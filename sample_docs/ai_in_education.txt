@@ -1,0 +1,9 @@
+Artificial Intelligence in Education
+
+AI can support personalised learning by adapting practice questions, explanations, and pacing to each student's current understanding. A tutoring system that notices a learner repeatedly missing fraction problems can offer a worked example, then simpler exercises, then return to the original level once confidence improves.
+
+For teachers, the most reliable gains come from assistance rather than automation. AI tools can draft quiz questions from lecture notes, summarise common misconceptions across a class, and generate first-pass feedback that the teacher reviews and edits. Keeping the teacher in the loop protects accuracy and preserves the human judgement that assessment requires.
+
+Institutions adopting AI in education should address academic integrity, data privacy, and equitable access. Students need clear guidance on when AI assistance is permitted, and colleges must ensure that personal data sent to external services is protected. Access also matters: if only some students can afford premium tools, AI can widen existing gaps instead of narrowing them.
+
+Used thoughtfully, document-grounded assistants are a practical starting point. A question-answering tool restricted to approved course materials, with citations to the exact source passage, helps students revise while letting faculty audit every answer the system gives.

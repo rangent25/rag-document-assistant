@@ -1,0 +1,9 @@
+Retrieval-Augmented Generation: A Short Primer
+
+Retrieval-augmented generation, usually shortened to RAG, is a pattern for answering questions with a language model that first looks up relevant passages from a trusted document collection. Instead of relying only on what the model memorised during training, the system retrieves evidence at question time and grounds the answer in that evidence.
+
+A typical RAG pipeline has four stages. First, documents are split into smaller chunks so that retrieval can return focused passages rather than whole files. Second, the chunks are indexed, either with lexical methods such as BM25 and TF-IDF or with vector embeddings from a neural model. Third, the user's question is matched against the index and the highest-scoring chunks are retrieved. Fourth, an answer is composed from those chunks, ideally with citations that point back to the source file and chunk.
+
+RAG reduces hallucination because the answer is constrained by retrieved text. When the evidence is shown with citations, a reader can verify each claim against the original document. RAG does not eliminate errors: if retrieval returns the wrong passages, or if the source documents themselves are outdated, the answer can still mislead. Good chunking, careful ranking, and honest "not found" responses matter as much as the generation model.
+
+Lexical retrieval remains useful even in the embedding era. BM25 rewards rare query terms, normalises for document length, and needs no training data or GPU. For small, well-structured collections such as course notes, policy documents, and research summaries, BM25 with cited extractive answers is a transparent and inexpensive baseline before adding vector search or a large language model.

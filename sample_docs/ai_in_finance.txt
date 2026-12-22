@@ -1,0 +1,9 @@
+Artificial Intelligence in Finance
+
+Banks and fintech firms use AI for credit scoring, fraud detection, customer support, and document processing. Machine-learning models can find patterns in transaction data that rule-based systems miss, flagging unusual payments within milliseconds and reducing losses from card fraud.
+
+Credit decisions carry special risks. A model trained on historical lending data can reproduce past bias against particular regions, occupations, or communities, even when protected attributes are removed from the inputs. Banks must therefore test models for disparate impact, keep explanations for declined applications, and give customers a route to human review.
+
+Regulators increasingly expect model governance: documented data sources, validation on data the model has not seen, monitoring for drift as economic conditions change, and clear accountability when an automated decision causes harm. An accurate model that nobody can explain or audit is a liability, not an asset.
+
+Retrieval systems also have a role in finance. Analysts can query internal policy manuals, circulars, and research notes with cited answers instead of searching folders by hand, provided access controls ensure that confidential documents are only retrieved for staff who are authorised to see them.
